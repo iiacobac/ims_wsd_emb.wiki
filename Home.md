@@ -10,8 +10,8 @@ Reference
 
 Main paper to be cited
 
-    @InProceedings{iiacobac-evaluation:2015:,
+    @InProceedings{iiacobac-evaluation:2016:,
       author    = {I. Iacobacci, M. T. Pilehvar and R. Navigli.},
       title     = {Embeddings for Word Sense Disambiguation: An Evaluation Study},  
-      year      = {2015},
+      year      = {ACL 2016},
     }
